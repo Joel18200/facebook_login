@@ -1,4 +1,17 @@
-# face_book
+# Flutter Login UI Demo
+
+A Flutter UI practice project. The main screen is mounted from `lib/pages/facebooklogin.dart`; this repository documents a visual demo, not an official authentication integration.
+
+## Run locally
+
+Use Flutter with Dart 3.5.3 or later within Dart 3.x.
+
+```bash
+flutter pub get
+flutter run
+```
+
+Do not enter real account credentials into a UI demo.
 
 A new Flutter project.
 
